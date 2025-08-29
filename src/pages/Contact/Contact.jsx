@@ -24,7 +24,7 @@ const Contact = () => {
             <h3>Get in Touch</h3>
             <div className="contact-item">
               <h4>📍 Address</h4>
-              <p>123 Fashion Street<br />New York, NY 10001</p>
+              <p>123 Fashion Street<br />India, NY 10001</p>
             </div>
             <div className="contact-item">
               <h4>📞 Phone</h4>

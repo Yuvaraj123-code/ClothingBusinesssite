@@ -8,6 +8,20 @@ const Header = () => {
   const [searchQuery, setSearchQuery] = React.useState('');
   const { getCartCount } = useCart();
 
+
+   React.useEffect(() => {
+    if (isMenuOpen) {
+      document.body.classList.add('nav-open');
+    } else {
+      document.body.classList.remove('nav-open');
+    }
+    
+    // Cleanup on component unmount
+    return () => {
+      document.body.classList.remove('nav-open');
+    };
+  }, [isMenuOpen]);
+
   return (
     <header className="header">
       <div className="header-top">

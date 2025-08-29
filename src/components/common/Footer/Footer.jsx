@@ -46,7 +46,7 @@ const Footer = () => (
       </div>
       
       <div className="footer-bottom">
-        <p>&copy; 2024 ThreadCrafters. All rights reserved.</p>
+        <p>&copy; 2025 ThreadCrafters. All rights reserved.</p>
       </div>
     </div>
   </footer>
